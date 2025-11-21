@@ -1,0 +1,215 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(to bottom, #c9e7ff, #d8f0ff);
+}
+
+/* Main Container */
+.todo-container {
+  width: 700px;
+  margin: 70px auto;
+  background: white;
+  padding: 40px 50px;
+  border-radius: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Title */
+.todo-title {
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 25px;
+  color: #0056c9;
+  letter-spacing: 1px;
+}
+
+/* Input Box */
+.todo-input {
+  width: 90%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 2px solid #a9d3ff;
+  font-size: 17px;
+  outline: none;
+  margin-bottom: 20px;
+  transition: 0.2s;
+}
+
+.todo-input:focus {
+  border-color: #007bff;
+}
+
+/* Buttons Row */
+.btn-row {
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-add {
+  background: #007bff;
+  color: white;
+  margin-right: 12px;
+}
+
+.btn-add:hover {
+  background: #0068d1;
+}
+
+.btn-clear {
+  background: #6c757d;
+  color: white;
+}
+
+.btn-clear:hover {
+  background: #5b6369;
+}
+
+/* Counter Text */
+.counter {
+  font-weight: bold;
+  margin-bottom: 20px;
+  font-size: 17px;
+}
+
+/* Task Card */
+.task-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  background: #fffaf2;
+  border: 2px solid #ffd27f;
+  border-radius: 12px;
+  margin: 12px 0;
+  transition: 0.25s;
+}
+
+.task-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Task text */
+.task-text {
+  font-size: 18px;
+  width: 70%;
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #008f0c;
+}
+
+/* Edit button */
+.btn-edit {
+  background: #f0ad4e;
+  color: white;
+  margin-right: 10px;
+}
+
+.btn-edit:hover {
+  background: #d99634;
+}
+
+/* Save button */
+.btn-save {
+  background: #28a745;
+  color: white;
+  margin-right: 10px;
+}
+
+.btn-save:hover {
+  background: #208a38;
+}
+
+/* Delete button (icon) */
+.btn-del {
+  background: #ff4d4d;
+  color: white;
+  font-size: 20px;
+  padding: 6px 12px;
+}
+
+.btn-del:hover {
+  background: #d63838;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #a8cfff, #dff1ff);
+  height: 100vh;
+}
+.container {
+  max-width: 600px;
+  margin: 70px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+h1 {
+  color: #0056d6;
+  font-size: 42px;
+  margin-bottom: 25px;
+  font-weight: 700;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+input {
+  width: 85%;
+  padding: 14px;
+  border: 2px solid #c5d9ff;
+  border-radius: 12px;
+  outline: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #0056d6;
+  transform: scale(1.02);
+}
+button {
+  padding: 12px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.add-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.add-btn:hover {
+  background-color: #005ad1;
+  transform: scale(1.05);
+}
+
+.clear-btn {
+  background-color: #555;
+  color: white;
+}
+
+.clear-btn:hover {
+  background-color: #333;
+  transform: scale(1.05);
+}
